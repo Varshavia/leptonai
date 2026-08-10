@@ -332,7 +332,6 @@ def upload(
 
         attempts = auto_recover
         while attempts > 0:
-
             # On the final attempt, or if there's only one attempt,
             # we don't add --partial to ensure rsync cleans up any .partial files.
             cur_flags = flags + " --partial" if attempts > 1 else flags

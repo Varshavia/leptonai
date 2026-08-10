@@ -1958,7 +1958,6 @@ def update(
             lepton_deployment.metadata.semantic_version,
         ])
         if will_restart:
-
             replicas = client.deployment.get_replicas(lepton_deployment)
 
             version_str_list = [lepton_deployment.metadata.semantic_version] + [
